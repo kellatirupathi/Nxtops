@@ -1,8 +1,6 @@
 <div align="center">
 
-# NXTOPS · NIAT Placement Platform
-
-**One app for NIAT's student training and placements: from a student's first form to a company hiring them.**
+# NXTOPS
 
 <br/>
 
