@@ -11,11 +11,11 @@
 <table>
   <tr>
     <td align="center" width="260">
-      <a href="#niat-academy"><img src="artifacts/niat-platform/public/niat-wordmark.svg" alt="NIAT & Academy" height="44"/></a><br/>
+      <a href="#niat-academy"><img src="assets/niat-wordmark.svg" alt="NIAT & Academy" height="44"/></a><br/>
       <b>NIAT &amp; Academy</b><br/><sub>Default · open below</sub>
     </td>
     <td align="center" width="260">
-      <a href="#intensive-offline"><img src="artifacts/niat-platform/public/brand/intensive-logo.png" alt="NxtWave Intensive" height="44"/></a><br/>
+      <a href="#intensive-offline"><img src="assets/intensive-logo.png" alt="NxtWave Intensive" height="44"/></a><br/>
       <b>Intensive Offline</b><br/><sub>Click, then open its section</sub>
     </td>
     <td align="center" width="260">
@@ -565,7 +565,7 @@ Model: Gemini by default; Claude when chosen in *Settings › Config › AI*.
 
 <br/>
 
-<img src="artifacts/niat-platform/public/brand/intensive-logo.png" alt="NxtWave Intensive" height="36"/>
+<img src="assets/intensive-logo.png" alt="NxtWave Intensive" height="36"/>
 
 ### 1. What is different
 
@@ -867,7 +867,6 @@ All of these run inside the API server, and unfinished work resumes after a rest
 - Type check: run `npx tsc --noEmit -p tsconfig.json` in `artifacts/niat-platform` and in `artifacts/api-server`.
 - Tests: `pnpm --filter @workspace/api-server run test:jobflow` and `run test:portal`.
 - Commits go to `main` after review; deploy with §7.
-- More detail: [`docs/APPLICATION_FLOW.md`](docs/APPLICATION_FLOW.md).
 
 </details>
 
